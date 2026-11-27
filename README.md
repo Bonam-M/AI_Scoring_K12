@@ -1,6 +1,6 @@
 # AI scoring in K-12 Education
 
-## Exploring the Sociotechnical Impacts of Algorithmic Scoring in K-12 Standardized Exams: A Mixed-Methods Study
+#### Exploring the Sociotechnical Impacts of Algorithmic Scoring in K-12 Standardized Exams: A Mixed-Methods Study
 
 An ongoing study byy **Bonam Mingole, Jacqueline Huff, and Dr. Sarah Rajtmajer**  from the College of Information Sciences and Technology, Pennsylvania State University
 
@@ -8,7 +8,7 @@ Preliminary findings presented at the 2026 Conference on [Ethics Across the Curr
 
 📄 **[View the poster (PDF)](AI_Scoring_K12_Poster.pdf)**
 
-### Overview
+## Overview
 
 This study looks at whether introducing algorithmic (machine) scoring of open-ended responses changed the scores students receive on K-12 state standardized assessments. It also asks whether those changes differed for subgroups such as English learners and economically disadvantaged students. It combines:
 
